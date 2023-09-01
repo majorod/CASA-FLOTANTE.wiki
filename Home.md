@@ -1,1 +1,6 @@
-Welcome to the CASA-FLOTANTE wiki!
+¿Qué son exactamente las casas flotantes?
+Lo primero que debemos tener en cuenta es que una casa flotante no es un barco flotante. Esto es, una casa flotante, como su propio nombre indica, debe contar con las mismas instalaciones que una casa convencional para considerarse una vivienda. Eso significa que debe estar anclada en un puerto o río, con sus desagües unidos al alcantarillado, conexión eléctrica y de agua. Por supuesto, por ellas debemos pagar impuestos que, dependiendo de la zona, pueden ser los mismos o algo menores que los de una casa normal, Algo parecido a lo que ocurre con [las casas prefabricadas}.
+
+¿QUÉ VENTAJAS TIENEN FRENTE A OTRAS CASAS?
+El hecho de que floten las puede convertir en un tipo de vivienda muy útil en aquellos lugares amenazados por la subida de los océanos por causa del cambio climático. El mar subirá pero este tipo de casas nunca sufrirán inundaciones. Además, pueden desplazarse y anclarse en otros lugares y cuentan con un encanto especial al estar flotando sobre el agua y con un peculiar paisaje. Además, pueden ser toda atracción turística como el conocido barrio de Schoonschip en Ámsterdam y nuevas comunidades que están surgiendo en la Polinesia Francesa
+#  ![](https://img.yachtall.com/image-sale-boat/waterlily-large-double-suite-v1-houseboat-list-147535ab6045739b8.jpg)
